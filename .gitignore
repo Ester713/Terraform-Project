@@ -1,10 +1,13 @@
-# Terraform state files — never commit
-*.tfstate
-*.tfstate.backup
+# Terraform directory — never commit
 .terraform/
+**/.terraform/*
 .terraform.lock.hcl
 
-# Sensitive variable files — never commit
+# State files
+*.tfstate
+*.tfstate.backup
+
+# Sensitive files
 *.tfvars
 
 # Disabled files
