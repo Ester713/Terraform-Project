@@ -1,0 +1,17 @@
+# Terraform state files — never commit
+*.tfstate
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+
+# Sensitive variable files — never commit
+*.tfvars
+
+# Disabled files
+*.disabled
+
+# Lambda zip files
+lambda/*.zip
+
+# Crash logs
+crash.log
